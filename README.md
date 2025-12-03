@@ -1,0 +1,2 @@
+# Employee-data-analysis-dashboard-with-Pandas-and-Matplotlib
+A comprehensive Python-based employee data analysis dashboard that processes CSV files containing employee information and generates meaningful insights through statistical analysis and data visualizations. Built using Pandas for data manipulation, NumPy for numerical computations, and Matplotlib for creating professional charts and graphs.
